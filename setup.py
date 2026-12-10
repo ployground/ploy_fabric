@@ -12,7 +12,8 @@ version = "2.0.0"
 install_requires = [
     'setuptools',
     'ploy >= 2.0.0',
-    'Fabric>=1.4.0,!=1.8.3,<2dev']
+    'Fabric>=1.4.0,!=1.8.3,<2dev;python_version<"3"',
+    'fab-classic;python_version>="3"']
 
 classifiers = [
     'Environment :: Console',
